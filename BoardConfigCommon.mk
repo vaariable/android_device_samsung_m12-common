@@ -107,6 +107,7 @@ AB_OTA_UPDATER := false
 
 ## Keymaster
 TARGET_KEYMASTER_VARIANT := samsung
+$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/m12-common:libskeymaster4device)
 
 ## Manifest
 # HIDL
