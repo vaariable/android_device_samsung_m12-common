@@ -270,7 +270,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel \
     hardware/samsung \
-    hardware/samsung/aidl/power-libperfmgr
+    hardware/google/pixel/power-libperfmgr
 
 # Thermal
 PRODUCT_PACKAGES += \
