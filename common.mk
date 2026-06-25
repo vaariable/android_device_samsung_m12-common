@@ -74,7 +74,6 @@ PRODUCT_PACKAGES += \
 
 # ConfigStore
 PRODUCT_PACKAGES += \
-    disable_configstore
 
 # Fingerprint
 PRODUCT_PACKAGES += \
