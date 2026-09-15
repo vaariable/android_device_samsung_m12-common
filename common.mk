@@ -261,6 +261,7 @@ PRODUCT_PACKAGES += \
 # Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     hardware/samsung_slsi/libbt \
+    hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib \
     $(COMMON_PATH) \
     hardware/google/interfaces \
     hardware/google/pixel \
