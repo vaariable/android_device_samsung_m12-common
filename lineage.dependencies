@@ -22,5 +22,9 @@
     {
         "repository": "android_kernel_samsung_exynos850",
         "target_path": "kernel/samsung/exynos850"
+    },
+    {
+        "repository": "android_packages_apps_ims",
+        "target_path": "packages/apps/Ims"
     }
 ]
