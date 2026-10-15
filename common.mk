@@ -57,6 +57,9 @@ PRODUCT_PACKAGES += \
     libbt-vendor:64
 
 
+# CarrierSettings
+PRODUCT_PACKAGES += \
+    CarrierSettingsResCommon
 
 # Camera
 PRODUCT_PACKAGES += \
