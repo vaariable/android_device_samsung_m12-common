@@ -9,3 +9,9 @@ allow hal_drm_widevine mediacodec:fd use;
 
 allow hal_drm_widevine mnt_vendor_file:dir search;
 allow hal_drm_widevine mnt_vendor_file:file r_file_perms;
+
+allow hal_drm_widevine {
+    dmabuf_system_heap_device
+    dmabuf_system_secure_heap_device
+    vendor_dmabuf_heap_device
+}:chr_file r_file_perms;

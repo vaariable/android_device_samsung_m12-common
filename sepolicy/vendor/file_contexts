@@ -46,6 +46,9 @@
 /dev/g2d                                                                                                  u:object_r:graphics_device:s0
 
 # Secmem
+/dev/dmabuf_container                                                                                     u:object_r:dmabuf_container_device:s0
+/dev/dma_heap/(crypto|camera)(-uncached)?                                                                 u:object_r:vendor_dmabuf_heap_device:s0
+/dev/dma_heap/(vframe|vscaler|ext_ui|tui|secure_camera)-secure                                            u:object_r:vendor_dmabuf_secure_heap_device:s0
 /dev/s5p-smem                                                                                             u:object_r:secmem_device:s0
 
 # Sensors
