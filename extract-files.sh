@@ -63,6 +63,9 @@ function blob_fixup() {
         vendor/bin/vaultkeeperd|vendor/lib64/libvkservice.so)
             sed -i 's/ro\.factory\.factory_binary/ro.vendor.factory_binary\x00/g' "${2}"
             ;;
+        vendor/etc/init/vaultkeeper_common.rc)
+            grep -q 'oneshot' "${2}" || sed -i '/service vaultkeeper \/vendor\/bin\/vaultkeeperd/,/^$/ { /disabled/a\    oneshot' -e '}' "${2}"
+            ;;
         vendor/bin/cass|vendor/lib/hw/audio.primary.exynos850.so|vendor/lib/libaudio-ril.so|vendor/lib64/libwrappergps.so)
             "${PATCHELF}" --replace-needed libsecril-client.so libsecril-client-stock.so "${2}"
             ;;
@@ -89,9 +92,8 @@ function blob_fixup() {
             xxd -p -c0 "${2}" | sed "s/080040f9082940f900013fd6/080040f9082540f900013fd6/g" | xxd -r -p > "${2}".patched
             mv "${2}".patched "${2}"
             ;;
-        vendor/lib*/libskeymaster4device.so)
-            "${PATCHELF}" --replace-needed libcrypto.so libcrypto-tm.so "${2}"
-            "${PATCHELF}" --add-needed libssl-tm.so "${2}"
+        vendor/lib*/libkeymaster_helper.so|vendor/lib*/libskeymaster4device.so)
+            "${PATCHELF}" --replace-needed libcrypto.so libcryptx.so "${2}"
             "${PATCHELF}" --add-needed libshim_crypto.so "${2}"
             ;;
         vendor/lib*/libwvhidl.so)
