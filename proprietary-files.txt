@@ -293,3 +293,6 @@ vendor/etc/wifi/slsi_reg_database.bin
 # Swap file
 vendor/etc/fstab.ramplus
 vendor/etc/init/init.ramplus.rc
+
+# VNDK 33 crypto for Samsung keymaster (unique SONAME)
+-vendor/lib64/libcryptx.so

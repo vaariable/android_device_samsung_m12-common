@@ -146,9 +146,8 @@ PRODUCT_PACKAGES += \
     libkeymaster4_1support.vendor:64
 
 PRODUCT_PACKAGES += \
-    libcrypto-tm \
-    libshim_crypto:64 \
-    libssl-tm
+    libcryptx \
+    libshim_crypto:64
 
 # Lights
 PRODUCT_PACKAGES += \
