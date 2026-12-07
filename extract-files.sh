@@ -82,6 +82,10 @@ function blob_fixup() {
         vendor/lib*/libexynoscamera3.so)
             "${PATCHELF}" --add-needed libshim_ui.so "${2}"
             ;;
+        vendor/lib64/libion_exynos.so)
+            xxd -p -c0 "${2}" | sed "s/fd7bbea9f44f01a9fd030091080000d0f303002a08411291/1f0800716d000054600300141f2003d5e0031f2ac0035fd6/g" | xxd -r -p > "${2}".patched
+            mv "${2}".patched "${2}"
+            ;;
         vendor/lib/libexynosgraphicbuffer.so)
             "${PATCHELF}" --add-needed libshim_ui.so "${2}"
             xxd -p -c0 "${2}" | sed "s/01688e6a0899/01684e6a0899/g" | xxd -r -p > "${2}".patched
