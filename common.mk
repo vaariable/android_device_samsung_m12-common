@@ -138,6 +138,9 @@ PRODUCT_COPY_FILES += \
 # Kernel
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.bpf.kver_override=5.10.239
+
 # Keymaster
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0-service.samsung \
