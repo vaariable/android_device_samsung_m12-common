@@ -39,9 +39,9 @@ BOARD_MKBOOTIMG_ARGS += --tags_offset 0x00000100
 $(call soong_config_set_bool,samsungCameraVars,usage_64bit,true)
 $(call soong_config_set,exynos_camera,target_soc_base,exynos3830)
 $(call soong_config_set,exynos_camera,back_camera_sensor,SENSOR_NAME_S5KGM2)
-$(call soong_config_set,exynos_camera,back_2_camera_sensor,SENSOR_NAME_S5K4HA)
+$(call soong_config_set,exynos_camera,back_2_camera_sensor,SENSOR_NAME_GC5035)
 $(call soong_config_set,exynos_camera,back_3_camera_sensor,SENSOR_NAME_GC02M1)
-$(call soong_config_set,exynos_camera,front_camera_sensor,SENSOR_NAME_HI1336)
+$(call soong_config_set,exynos_camera,front_camera_sensor,SENSOR_NAME_SR846)
 $(call soong_config_set,exynos_camera,back_camera_rotation,90)
 $(call soong_config_set,exynos_camera,front_camera_rotation,270)
 $(call soong_config_set,exynos_camera,secure_camera_rotation,0)
@@ -66,8 +66,8 @@ BOARD_KERNEL_SEPARATED_DTBO := true
 
 # Dynamic Partitions
 BOARD_SUPER_PARTITION_GROUPS := samsung_dynamic_partitions
-BOARD_SUPER_PARTITION_SIZE := 5557452800
-BOARD_SAMSUNG_DYNAMIC_PARTITIONS_SIZE := 5556404224
+BOARD_SUPER_PARTITION_SIZE := 6018826240
+BOARD_SAMSUNG_DYNAMIC_PARTITIONS_SIZE := 6017777664
 BOARD_SAMSUNG_DYNAMIC_PARTITIONS_PARTITION_LIST := \
     odm \
     product \
@@ -120,7 +120,7 @@ $(call soong_config_set_bool,lineage_health,charging_control_supports_toggle,tru
 BOARD_USES_METADATA_PARTITION := true
 
 # Partitions
-BOARD_BOOTIMAGE_PARTITION_SIZE := 37748736
+BOARD_BOOTIMAGE_PARTITION_SIZE := 46137344
 BOARD_CACHEIMAGE_PARTITION_SIZE := 209715200
 BOARD_DTBOIMG_PARTITION_SIZE := 8388608
 BOARD_FLASH_BLOCK_SIZE := 4096
@@ -152,7 +152,7 @@ ENABLE_VENDOR_RIL_SERVICE := true
 $(call soong_config_set,cbd,protocol,sipc)
 
 # Security
-VENDOR_SECURITY_PATCH := 2024-05-01
+VENDOR_SECURITY_PATCH := 2024-10-01
 
 # SELinux
 BOARD_SEPOLICY_TEE_FLAVOR := teegris

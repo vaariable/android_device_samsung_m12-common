@@ -32,7 +32,7 @@ def AddImage(info, basename, dest):
 def OTA_Assertions(info):
   cmd = (
       'assert(exynos850.verify_bootloader_min("") == "1" || '
-      'abort("ERROR: This build requires a bootloader with binary version C. Please update your firmware."););'
+      'abort("ERROR: This build requires a bootloader with binary version 9 or higher. Please update your firmware."););'
   )
   info.script.AppendExtra(cmd)
   return

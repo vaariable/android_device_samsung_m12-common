@@ -21,7 +21,7 @@ Value* VerifyBootloader(const char* name, State* state,
     }
 
     char ninth_char = bootloader[8];  // index 8 = 9th character
-    if (ninth_char == 'C') {
+    if (ninth_char >= '9') {
         return StringValue("1");
     } else {
         return StringValue("0");
