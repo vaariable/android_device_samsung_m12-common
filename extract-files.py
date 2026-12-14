@@ -19,7 +19,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/samsung/a21s-common',
+    'device/samsung/m12-common',
     'hardware/samsung',
     'hardware/samsung_slsi-linaro/exynos',
     'hardware/samsung_slsi-linaro/graphics',
@@ -63,7 +63,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'a21s-common',
+    'm12-common',
     'samsung',
     namespace_imports=namespace_imports,
     blob_fixups=blob_fixups,

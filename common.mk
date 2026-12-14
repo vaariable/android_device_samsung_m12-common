@@ -20,7 +20,7 @@ PRODUCT_PACKAGES += \
     SamsungDAP \
     SoundBoosterStage
 
-$(call soong_config_set,samsungAudioVars,soundbooster_dsp_library,//vendor/samsung/a21s-common:lib_SoundBooster_ver1050)
+$(call soong_config_set,samsungAudioVars,soundbooster_dsp_library,//vendor/samsung/m12-common:lib_SoundBooster_ver1050)
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
@@ -137,7 +137,7 @@ PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0-service.samsung
 
-$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/a21s-common:libskeymaster4device)
+$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/m12-common:libskeymaster4device)
 
 # Lineage Health
 PRODUCT_PACKAGES += \
@@ -306,4 +306,4 @@ PRODUCT_CFI_INCLUDE_PATHS += hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_li
 $(call inherit-product, hardware/samsung_slsi-linaro/config/config.mk)
 
 # Call the proprietary setup
-$(call inherit-product, vendor/samsung/a21s-common/a21s-common-vendor.mk)
+$(call inherit-product, vendor/samsung/m12-common/m12-common-vendor.mk)

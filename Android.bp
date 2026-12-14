@@ -5,6 +5,6 @@
 
 soong_namespace {
     imports: [
-        "vendor/samsung/a21s-common",
+        "vendor/samsung/m12-common",
     ],
 }

@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-COMMON_PATH := device/samsung/a21s-common
+COMMON_PATH := device/samsung/m12-common
 
 # A/B
 AB_OTA_UPDATER := false
@@ -23,7 +23,7 @@ TARGET_2ND_CPU_VARIANT := generic
 # Audio
 $(call soong_config_set,android_hardware_audio,run_64bit,true)
 $(call soong_config_set,exynos_audio,PREDEFINED_LOW_CAPTURE_DURATION,20)
-$(call soong_config_set,exynos_audio,PROXY_LIBRARY,//device/samsung/a21s-common:libaudioproxy)
+$(call soong_config_set,exynos_audio,PROXY_LIBRARY,//device/samsung/m12-common:libaudioproxy)
 
 # Boot Image
 BOARD_CUSTOM_BOOTIMG := true
@@ -61,7 +61,7 @@ BOARD_DTB_CFG := $(COMMON_PATH)/configs/kernel/exynos850.cfg
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 
 # DTBO
-BOARD_DTBO_CFG := $(COMMON_PATH)/configs/kernel/a21s.cfg
+BOARD_DTBO_CFG := $(COMMON_PATH)/configs/kernel/m12.cfg
 BOARD_KERNEL_SEPARATED_DTBO := true
 
 # Dynamic Partitions
@@ -99,7 +99,7 @@ TARGET_USES_VULKAN := true
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
 
 # Init
-$(call soong_config_set,libinit,vendor_init_lib,//device/samsung/a21s-common:libinit_exynos3830)
+$(call soong_config_set,libinit,vendor_init_lib,//device/samsung/m12-common:libinit_exynos3830)
 
 # Kernel
 BOARD_KERNEL_IMAGE_NAME := Image
@@ -186,4 +186,4 @@ WPA_SUPPLICANT_VERSION           := VER_0_8_X
 include hardware/samsung_slsi-linaro/config/BoardConfig850.mk
 
 # Inherit proprietary vendor configuartion
-include vendor/samsung/a21s-common/BoardConfigVendor.mk
+include vendor/samsung/m12-common/BoardConfigVendor.mk
