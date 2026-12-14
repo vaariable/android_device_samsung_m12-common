@@ -12,3 +12,4 @@ allow init shell_exec:file { execute open read };
 allow init tmpfs:lnk_file create;
 allow init sysfs_gps:file setattr;
 
+allow init sec_efs_file:dir mounton;
